@@ -4,3 +4,8 @@ Makefiles
 NDS
 Richèl
 ndsmake
+CI
+GoatCounter
+Zensical
+ID
+GPL
